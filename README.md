@@ -1,6 +1,6 @@
 # OpenStack Toolbox 🧰
 
-![Build](https://github.com/ClaraVnk/openstack-toolbox/workflows/Build%20and%20Publish%20Docker/badge.svg)
+[![Build](https://github.com/ClaraVnk/openstack-toolbox/actions/workflows/build.yml/badge.svg)](https://github.com/ClaraVnk/openstack-toolbox/actions/workflows/build.yml)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Infomaniak](https://img.shields.io/badge/infomaniak-0098FF?style=for-the-badge&logo=infomaniak&logoColor=white)
@@ -9,9 +9,9 @@
 
 A suite of tools to optimize and manage your OpenStack resources, with multilingual support (FR/EN).
 
-> **Version 1.6.1** - Code quality improvements, security enhancements, and better reliability!
+> **Latest release: [1.6.0](https://pypi.org/project/openstack-toolbox/) (PyPI)** - 1.6.1 (code quality, security and reliability fixes) is in preparation and not yet released.
 
-## ✨ What's New in v1.6.1
+## ✨ Coming in v1.6.1 (unreleased)
 
 - 🔒 **HTTP timeout protection** - All HTTP requests now have 30s timeout to prevent indefinite hangs
 - 🧹 **Code quality** - Formatted with Black and isort, cleaned unused imports
@@ -47,6 +47,12 @@ A suite of tools to optimize and manage your OpenStack resources, with multiling
 
 ## 🛠️ Installation
 
+### 📦 From PyPI
+
+```bash
+pip install openstack-toolbox
+```
+
 ### 🐳 Docker (Recommended)
 
 Docker deployment includes **all features**: Prometheus metrics collector + automated cron tasks (weekly reports, daily summaries, optimization).
@@ -55,7 +61,7 @@ Docker deployment includes **all features**: Prometheus metrics collector + auto
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/openstack-toolbox.git
+git clone https://github.com/ClaraVnk/openstack-toolbox.git
 cd openstack-toolbox
 
 # Configure credentials
@@ -83,7 +89,7 @@ Edit `.env` file with your credentials:
 
 ```env
 # OpenStack (required)
-OS_AUTH_URL=https://api.pub1.infomaniak.cloud:5000/v3
+OS_AUTH_URL=https://api.pub1.infomaniak.cloud/identity/v3
 OS_PROJECT_NAME=your-project
 OS_USERNAME=your-username
 OS_PASSWORD=your-password
@@ -265,7 +271,7 @@ docker exec openstack-toolbox tail -f /var/log/openstack-toolbox/weekly-notifica
 ### 💻 From source (for development)
 
 ```bash
-git clone https://github.com/your-username/openstack-toolbox.git
+git clone https://github.com/ClaraVnk/openstack-toolbox.git
 cd openstack-toolbox
 
 # Install in development mode
@@ -534,7 +540,7 @@ weekly-notification
 
 ## 📝 Changelog
 
-### [1.6.1] - 2024-12-19
+### [1.6.1] - Unreleased
 
 **Fixed:**
 - 🔧 Fixed relative imports in all modules (from `src.` to `.`)
@@ -554,7 +560,7 @@ weekly-notification
 
 **No breaking changes** - Full backward compatibility maintained
 
-### [1.6.0] - 2024-11-21
+### [1.6.0] - 2025-11-21
 
 **Added:**
 - 🔒 Encrypted SMTP passwords using Fernet (AES-128)
