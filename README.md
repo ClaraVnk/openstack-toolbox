@@ -89,7 +89,7 @@ Edit `.env` file with your credentials:
 
 ```env
 # OpenStack (required)
-OS_AUTH_URL=https://api.pub1.infomaniak.cloud:5000/v3
+OS_AUTH_URL=https://api.pub1.infomaniak.cloud/identity/v3
 OS_PROJECT_NAME=your-project
 OS_USERNAME=your-username
 OS_PASSWORD=your-password
